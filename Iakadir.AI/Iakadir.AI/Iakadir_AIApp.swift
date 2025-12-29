@@ -9,9 +9,24 @@ import SwiftUI
 
 @main
 struct Iakadir_AIApp: App {
+    @State private var showHome = false
+
     var body: some Scene {
         WindowGroup {
-            HomeView()
+            if showHome {
+                NavigationStack {
+                    SignupView()
+                }
+            } else {
+                LoadingPageView()
+                    .onAppear {
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 5) {
+                            withAnimation(.easeInOut) {
+                                showHome = true
+                            }
+                        }
+                    }
+            }
         }
     }
 }

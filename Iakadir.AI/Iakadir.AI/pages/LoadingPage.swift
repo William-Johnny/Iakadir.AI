@@ -47,7 +47,7 @@ struct HeadView: View {
         ZStack {
             Image("robot_head")
                 .resizable()
-                    .frame(width: 63, height: 50)
+                .frame(width: 63, height: 50)
         }
     }
 }

@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		191805072F01E02900A1D0B7 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 191805062F01E02900A1D0B7 /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		19ED19ED2F01598900CBD49F /* Iakadir.AI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Iakadir.AI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,16 +27,25 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				191805072F01E02900A1D0B7 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		191805052F01E02900A1D0B7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		19ED19E42F01598900CBD49F = {
 			isa = PBXGroup;
 			children = (
 				19ED19EF2F01598900CBD49F /* Iakadir.AI */,
+				191805052F01E02900A1D0B7 /* Frameworks */,
 				19ED19EE2F01598900CBD49F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -65,6 +78,7 @@
 			);
 			name = Iakadir.AI;
 			packageProductDependencies = (
+				191805062F01E02900A1D0B7 /* Supabase */,
 			);
 			productName = Iakadir.AI;
 			productReference = 19ED19ED2F01598900CBD49F /* Iakadir.AI.app */;
@@ -94,6 +108,9 @@
 			);
 			mainGroup = 19ED19E42F01598900CBD49F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				19ED1A312F01DE6100CBD49F /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 19ED19EE2F01598900CBD49F /* Products */;
 			projectDirPath = "";
@@ -328,6 +345,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		19ED1A312F01DE6100CBD49F /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		191805062F01E02900A1D0B7 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 19ED1A312F01DE6100CBD49F /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 19ED19E52F01598900CBD49F /* Project object */;
 }
